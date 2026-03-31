@@ -25,7 +25,7 @@ export default function SignUpForm({ setLogin }) {
 
   function submitHandler(e) {
     e.preventDefault();
-    if(formData.confirmPassword!=formData.password){
+    if(formData.confirmPassword!==formData.password){
       toast.error("Password is Not Match");
       return;
     }
