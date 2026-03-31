@@ -2,7 +2,8 @@
 import React, { useState } from 'react'
 import { AiOutlineEye, AiOutlineEyeInvisible } from 'react-icons/ai'
 import { useNavigate } from 'react-router-dom'
-import { toast } from 'react-toastify'
+// import { toast } from 'react-toastify'
+import { Link } from "react-router-dom";
 
 export default function LoginForm({ setLogin }) {
   const [formData, setFormData] = useState({ email: '', password: '' })
@@ -70,7 +71,12 @@ export default function LoginForm({ setLogin }) {
         </div>
 
         <div className="text-right mt-1">
-          <a href="#" className="text-sky-400 text-sm hover:underline">Forgot Password</a>
+          <Link 
+  to="/forgot-password" 
+  className="text-sky-400 text-sm hover:underline"
+>
+  Forgot Password
+</Link>
         </div>
       </label>
 
