@@ -1,7 +1,7 @@
 import React from 'react'
 import logo from '../Asset/Logo.svg'
 import { Link, useNavigate } from 'react-router-dom'
-import { toast } from "react-toastify";
+
 
 export default function NavBar(props){
   let login=props.login;
